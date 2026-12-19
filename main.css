@@ -1,7 +1,60 @@
-body,
-html {
-  /* height:100%; */
+body {
+  height: 100%;
+  width:  100%;
 
+  /* Remove horizontal scroll */
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+html {
+  /* Margin and Padding (DO NOT TOUCH) */
   margin: 0px;
   padding: 0px;
 }
+
+.container{
+  font-family: 'Courier New', Times, serif;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 5px 5px 5px 10px;
+  color: rgb(31, 87, 98);
+}
+
+.container2{
+  display: grid;
+  place-items: center;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.containerStore{
+  /* Equaldistant store items */
+  grid-template-columns: repeat(4, 1fr);
+
+  /* Wrapping the rows */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.store-item{
+  /* More Wrap Information */
+  flex: 1 0 21%;
+  margin: 5px;
+  background-color: aliceblue;
+  max-width: 21%;
+
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.store-item img{
+  max-height: 100px;
+  margin: 5px;
+}
+
+.store-item p{
+  text-wrap: auto;
+  height: 50px;
+}
+
